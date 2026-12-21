@@ -43,7 +43,7 @@ Urgências: `baixa`, `media`, `alta`, `critica`. Acentos são aceitos
 Requer apenas **Python 3.10+** — nenhuma dependência externa.
 
 ```bash
-git clone https://github.com/jadsonaalvees/demanda-cidada.git
+git clone https://github.com/jadsonalvespe/demanda-cidada.git
 cd demanda-cidada
 python3 -m demanda_cidada --help
 ```
@@ -165,7 +165,7 @@ em associação de bairro e sabe onde o calo aperta.
 
 ## Autor
 
-**Jadson Alves** ([@jadsonaalvees](https://github.com/jadsonaalvees)) —
+**Jadson Alves** ([@jadsonalvespe](https://github.com/jadsonalvespe)) —
 assessor parlamentar em Petrolina/PE.
 
 ## Licença
