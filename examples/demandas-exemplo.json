@@ -1,0 +1,72 @@
+{
+  "_aviso": "DADOS FICTÍCIOS DE EXEMPLO — pessoas, descrições e protocolos inventados apenas para demonstração.",
+  "demandas": [
+    {
+      "atualizado_em": "2026-12-19T12:00:00+00:00",
+      "bairro": "Centro",
+      "categoria": "iluminacao",
+      "criado_em": "2026-12-18T12:00:00+00:00",
+      "descricao": "[EXEMPLO FICTÍCIO] Poste apagado na esquina da praça há três noites.",
+      "historico": [
+        {
+          "data": "2026-12-18T12:00:00+00:00",
+          "observacao": "Demanda registrada.",
+          "status": "recebida"
+        },
+        {
+          "data": "2026-12-19T12:00:00+00:00",
+          "observacao": "[EXEMPLO] Ofício enviado ao órgão responsável.",
+          "status": "encaminhada"
+        }
+      ],
+      "nome": "Maria Exemplo",
+      "protocolo": "DC-2026-000001",
+      "resolvido_em": null,
+      "status": "encaminhada",
+      "urgencia": "alta"
+    },
+    {
+      "atualizado_em": "2026-12-17T12:00:00+00:00",
+      "bairro": "Jatobá",
+      "categoria": "buraco",
+      "criado_em": "2026-12-15T12:00:00+00:00",
+      "descricao": "[EXEMPLO FICTÍCIO] Buraco grande em frente ao ponto de ônibus.",
+      "historico": [
+        {
+          "data": "2026-12-15T12:00:00+00:00",
+          "observacao": "Demanda registrada.",
+          "status": "recebida"
+        },
+        {
+          "data": "2026-12-17T12:00:00+00:00",
+          "observacao": "[EXEMPLO] Via reparada.",
+          "status": "resolvida"
+        }
+      ],
+      "nome": null,
+      "protocolo": "DC-2026-000002",
+      "resolvido_em": "2026-12-17T12:00:00+00:00",
+      "status": "resolvida",
+      "urgencia": "media"
+    },
+    {
+      "atualizado_em": "2026-12-20T12:00:00+00:00",
+      "bairro": "Jatobá",
+      "categoria": "lixo",
+      "criado_em": "2026-12-20T12:00:00+00:00",
+      "descricao": "[EXEMPLO FICTÍCIO] Entulho acumulado na esquina da escola do bairro.",
+      "historico": [
+        {
+          "data": "2026-12-20T12:00:00+00:00",
+          "observacao": "Demanda registrada.",
+          "status": "recebida"
+        }
+      ],
+      "nome": null,
+      "protocolo": "DC-2026-000003",
+      "resolvido_em": null,
+      "status": "recebida",
+      "urgencia": "critica"
+    }
+  ]
+}
